@@ -1,0 +1,5 @@
+cmake-build-*/
+build/
+.idea/
+
+gaussian_openmp
