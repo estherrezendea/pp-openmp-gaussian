@@ -68,7 +68,7 @@ void gaussian_omp(double *input, double *output, int width, int height, int iter
     }
 
     if (current != output) {
-        #pragma omp parallel for schedule(dynamic)
+        #pragma omp parallel for schedule(static)
         for (int idx = 0; idx < width * height; idx++) {
             output[idx] = current[idx];
         }
